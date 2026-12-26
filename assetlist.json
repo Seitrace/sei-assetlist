@@ -529,7 +529,7 @@
       "coingecko_id": "usd-coin",
       "type_asset": "sdk.coin",
       "pointer_contract": {
-        "address": "0xc60cb642EF30EbaF8D625E38BD73534913388da7",
+        "address": "0x96E746F4CBeC9bDDb9B28025C5fc4a5c400e1Acd",
         "type_asset": "erc20"
       }
     },
@@ -555,7 +555,7 @@
       "coingecko_id": "weth",
       "type_asset": "sdk.coin",
       "pointer_contract": {
-        "address": "0x28417c04dfB49Ec881051B8930d74f8C740Eb688",
+        "address": "0x0334c3Cf7000F6Eb09688Ed9Cd76d1d428FB3812",
         "type_asset": "erc20"
       }
     },
@@ -582,7 +582,7 @@
       "coingecko_id": "usd-coin",
       "type_asset": "sdk.coin",
       "pointer_contract": {
-        "address": "0xA186cCd543732B1E6515e8f47AAAe989bA289665",
+        "address": "0xc1aE85944b3a239f797D264B1160417815AC3e6F",
         "type_asset": "erc20"
       }
     },
@@ -609,7 +609,7 @@
       "coingecko_id": "usd-coin",
       "type_asset": "sdk.coin",
       "pointer_contract": {
-        "address": "0x6EBC03CAb85815bc59a4286882c9Bad88a9A09fF",
+        "address": "0xC489C59b1131D379Cbc3A42AD154bBD6f1050F7c",
         "type_asset": "erc20"
       }
     },
@@ -663,7 +663,7 @@
       "coingecko_id": "usd-coin",
       "type_asset": "sdk.coin",
       "pointer_contract": {
-        "address": "0x2a5DC09df34c1276162b95415a38E5519E345c7F",
+        "address": "0x25CF63AD75c6d2a6aab43E14a0BA9E7Eb849B5b0",
         "type_asset": "erc20"
       }
     },
@@ -689,7 +689,7 @@
       "coingecko_id": "weth",
       "type_asset": "sdk.coin",
       "pointer_contract": {
-        "address": "0x9D128bE5d9C96A4A574A9bd277D7c18e331194bd",
+        "address": "0x581f076f3F6d10f73b7Fc5818284fC5Ca67fC64D",
         "type_asset": "erc20"
       }
     },
@@ -716,7 +716,7 @@
       "coingecko_id": "tether",
       "type_asset": "sdk.coin",
       "pointer_contract": {
-        "address": "0xDA9edB031e3dEF95D0350366718e02a1216DB0ED",
+        "address": "0x0bf5F17f0a71cf2bC014DD875e35E4B02311b8F1",
         "type_asset": "erc20"
       }
     },
